@@ -23,7 +23,7 @@
   },
   "devDependencies": {
     "babel-preset-expo": "^5.1.1",
-    "jest-expo": "^33.0.2",
+    "jest-expo": "^54.0.16",
     "react-test-renderer": "^16.9.0"
   },
   "private": true
